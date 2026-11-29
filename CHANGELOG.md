@@ -60,7 +60,7 @@ GitHub 上 star 数会从 `wechat-sticker-submit` 转移到 `charmoji`(GitHub re
 用法上的变化：
 
 - `--music` 现在收**配乐库别名**（默认「儿童轻快」，`reel bgm` 看清单），也仍接受本地路径。
-  配乐真源是 CortexOS `docs/manifest/music.json`，出片时会打印授权。
+  用 `reel bgm` 查看曲库，出片时会打印授权。
 - 新增 `--voice <音色>` 透传给 reel-kit 开配音；`--template` 换版式
 - 前置依赖从 museav 变成 reel-kit（`npm link` 一次）+ ffmpeg + Chrome
 
@@ -68,7 +68,7 @@ GitHub 上 star 数会从 `wechat-sticker-submit` 转移到 `charmoji`(GitHub re
 **只限上限不放大小图**，240×240 的表情在 900px 宽的舞台里只占一小块 ——
 跟 PIL 的 `thumbnail` 是同一个坑换成了 CSS 皮。
 
-教训写进了 `references/animated.md`：**动手前先 `cs repo <关键词>` 搜一遍**。
+教训写进了 `references/animated.md`：**动手前先搜索已有的项目和脚本**。
 
 ## 1.1.1 (2026-08-28)
 

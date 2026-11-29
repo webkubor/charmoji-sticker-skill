@@ -163,7 +163,7 @@ reel make --template sticker-promo \
 > 2026-08-28 走过弯路：先在 museav-cli 里做了个 `slideshow` 命令，后来才发现
 > reel-kit 早就做了同一件事，而且 HTML/CSS 排版能换行、能做阴影渐变，SVG 那版做不到。
 > **museav slideshow 已下线**，能力收敛到 reel-kit 一处。
-> 教训：动手前先 `cs repo <关键词>` 搜一遍。
+> 教训：动手前先搜索已有的项目和脚本。
 
 ## 四个坑（都已在 reel-kit 里修掉，这里记着是为了别再踩）
 
@@ -186,9 +186,6 @@ reel make --template sticker-promo \
 
 ## 配乐来源
 
-配乐真源是 CortexOS 的 [`docs/manifest/music.json`](https://gitlab.com/webkubor/CortexOS) 的
-`bgm` 段（本体在 R2，CDN `music.webkubor.online/bgm/`）。
-2026-10-28 起从原 `web-assets` 仓迁来 —— 那个仓已删除。
 `reel bgm` 看清单，`--bgm <别名>` 取用，**出片时会打印授权** ——
 片子要对外发，能不能商用必须当场看得见。
 

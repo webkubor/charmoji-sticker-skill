@@ -262,8 +262,8 @@ python3 $SKILL_DIR/scripts/make_submit.py ~/Desktop/my-album   # new_album.sh �
 
 ## Step 7 · 归档与通知
 
-素材母版按全局约定上 R2（`cs image upload`），**不要往 picx 加新图**。
-桌面目录只当临时切图区。投稿结果用 `cs notify` 广播。
+将素材母版备份到自己的对象存储，**不要往 picx 加新图**。
+桌面目录只当临时切图区。记录投稿结果。
 
 ---
 

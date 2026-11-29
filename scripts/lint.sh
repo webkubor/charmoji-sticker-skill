@@ -46,7 +46,7 @@ else
 fi
 
 # 4) 命令替换里只有一个外部命令且没 || true → 它失败就带走整个子 shell
-hits=$(grep -nE '^[[:space:]]*[A-Za-z_]+=\$\((museav|curl|gh|glab|cs) [^|]*\)[[:space:]]*$' $TARGETS 2>/dev/null | grep -vE '\|\| *true' || true)
+hits=$(grep -nE '^[[:space:]]*[A-Za-z_]+=\$\((museav|curl|gh|glab) [^|]*\)[[:space:]]*$' $TARGETS 2>/dev/null | grep -vE '\|\| *true' || true)
 if [[ -n "$hits" ]]; then
   say "❌" "命令替换缺 || true，命令失败会被 set -e 静默带走："
   echo "$hits" | sed 's/^/     /'
